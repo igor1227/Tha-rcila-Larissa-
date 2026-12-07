@@ -1,0 +1,6 @@
+{
+  "name": "Thárcila Larissa — Cirurgiã-Dentista",
+  "description": "Atendimento odontológico humano, transparente e personalizado em Serrinha e Feira de Santana - Bahia. Agende sua primeira consulta gratuita pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
